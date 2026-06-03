@@ -1,0 +1,7 @@
+interface:
+  display_name: "Security Paper Reader"
+  short_description: "Structured paper reading for security research"
+  default_prompt: "Use $paper-reading-security to read and summarize this security paper: [paper title or PDF path]"
+
+policy:
+  allow_implicit_invocation: true
